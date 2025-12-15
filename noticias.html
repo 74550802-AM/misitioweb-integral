@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NOTICIAS</title>
+  <link rel="stylesheet" href="noticias.css">
+</head>
+<body>
+
+
+<header class="navbar">
+  <div class="logo">DESIGN.COM</div>
+  <nav>
+    <ul class="nav-links">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="nosotros.html">Nosotros</a></li>
+      <li><a href="tienda.html">Tienda</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+      <li class="dropdown">
+        <a href="#" id="btn-mas">Más ▾</a>
+        <ul class="dropdown-menu" id="menu-mas">
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="noticias.html">Noticias</a></li>
+        </ul>
+      </li>
+    </ul>
+  </nav>
+</header>
+
+
+<section class="hero">
+  <h1>Novedades y Preguntas del Sistema</h1>
+</section>
+
+
+<main class="container">
+
+ 
+  <section class="alerts">
+    <h3>Alertas Categorizadas (Tabs)</h3>
+
+    <div class="tabs">
+      <button class="tab active" data-tab="all">Todas (3)</button>
+      <button class="tab success" data-tab="success">Éxito (1)</button>
+      <button class="tab danger" data-tab="danger">Crítico (1)</button>
+      <button class="tab warning" data-tab="warning">Aviso (1)</button>
+    </div>
+
+    <div class="alerts-box">
+      <div class="alert success" data-type="success">
+        <strong>[Éxito]</strong> Se ha desplegado la versión 5.3.3 de Bootstrap.
+      </div>
+
+      <div class="alert danger" data-type="danger">
+        <strong>[Crítico]</strong> Retraso en la carga de imágenes.
+      </div>
+
+      <div class="alert warning" data-type="warning">
+        <strong>[Aviso]</strong> La base de datos estará en mantenimiento este fin de semana.
+      </div>
+    </div>
+  </section>
+
+  
+  <aside class="faq">
+    <h3>Preguntas Frecuentes (Acordeón)</h3>
+
+    <div class="accordion-item">
+      <button class="accordion-header">¿Cuándo es el próximo webinar?</button>
+      <div class="accordion-body">
+        El próximo evento en vivo será el <strong>30 de Noviembre</strong>.
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <button class="accordion-header">¿Cómo reporto un error en la tienda?</button>
+      <div class="accordion-body">
+        Puedes reportarlo desde la sección de contacto.
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <button class="accordion-header">¿Hay nuevas ofertas disponibles?</button>
+      <div class="accordion-body">
+        Sí, revisa la sección de novedades.
+      </div>
+    </div>
+  </aside>
+
+</main>
+
+
+<footer>
+  Evaluación Integral ISIL © 2025-II
+</footer>
+
+<script src="noticias.js"></script>
+</body>
+</html>

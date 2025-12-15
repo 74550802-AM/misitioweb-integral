@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+
+  <meta charset="UTF-8">
+  <title>Nosotros</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+  
+  <link rel="stylesheet" href="estilos.css">
+
+
+
+
+<header class="navbar">
+  <div class="logo">DESIGN.COM</div>
+  <nav>
+    <ul class="nav-links">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="nosotros.html">Nosotros</a></li>
+      <li><a href="tienda.html">Tienda</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+      <li class="dropdown">
+        <a href="#">Más ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="noticias.html">Noticias</a></li>
+        </ul>
+      </li>
+    </ul>
+  </nav>
+</header>
+<body >
+ 
+<div style="height: 70px;"></div>
+
+
+<section class="container my-5" id="organizacion">
+
+  <h2 class="text-center fw-bold mb-5">Nuestra Organización</h2>
+
+  <div class="row">
+
+    
+    <div class="col-lg-4 mb-4">
+
+      
+      <div class="list-group" id="menuLateral">
+        <a class="list-group-item list-group-item-action active" href="#historia">
+          <i class="bi bi-clock-history me-2"></i>Historia
+        </a>
+        <a class="list-group-item list-group-item-action" href="#vision">
+          <i class="bi bi-eye me-2"></i>Visión
+        </a>
+        <a class="list-group-item list-group-item-action" href="#filosofia">
+          <i class="bi bi-lightbulb me-2"></i>Filosofía
+        </a>
+      </div>
+
+     
+      <button class="btn btn-primary btn-sm mt-3" data-bs-toggle="collapse" data-bs-target="#infoExtra">
+        Leer más info (Collapse)
+      </button>
+
+      <div class="collapse mt-2" id="infoExtra">
+        <div class="card card-body">
+          Este es un componente <strong>Collapse</strong> independiente.
+          Se usa para ocultar información secundaria.
+        </div>
+      </div>
+
+    </div>
+
+    
+    <div class="col-lg-8">
+
+      <div data-bs-spy="scroll" data-bs-target="#menuLateral" data-bs-offset="0" tabindex="0"
+           class="scrollspy-box p-3 border rounded">
+
+        <section id="historia" class="mb-4">
+          <h5>Historia</h5>
+          <p>
+            Nuestra empresa fue fundada con los principios de Bootstrap.
+            Somos expertos en grillas y componentes con una trayectoria sólida
+            desde 2015.
+          </p>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        </section>
+
+        <section id="vision" class="mb-4">
+          <h5>Visión</h5>
+          <p>
+            Ser líderes en desarrollo web moderno, accesible y responsive.
+          </p>
+        </section>
+
+        <section id="filosofia">
+          <h5>Filosofía</h5>
+          <p>
+            Creemos en el diseño limpio, la usabilidad y las buenas prácticas.
+          </p>
+        </section>
+
+      </div>
+
+    </div>
+  </div>
+
+  
+  <div class="mt-5">
+    <h4 class="mb-3">Preguntas Frecuentes (Acordeón)</h4>
+
+    <div class="accordion" id="faqAccordion">
+
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#faq1">
+            ¿Qué es Bootstrap?
+          </button>
+        </h2>
+        <div id="faq1" class="accordion-collapse collapse show">
+          <div class="accordion-body">
+            Bootstrap es un framework CSS para desarrollar sitios responsive y mobile-first.
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq2">
+            ¿Qué es el Grid System?
+          </button>
+        </h2>
+        <div id="faq2" class="accordion-collapse collapse">
+          <div class="accordion-body">
+            El Grid System permite organizar el contenido en filas y columnas flexibles.
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</section>
+</body>
+
+
+
+<footer class="footer py-4 mt-5">
+  <div class="container text-center">
+    <p class="mb-1">Evaluación Integral ISIL © 2025-II</p>
+    <small>Curso de Diseño y Desarrollo Web</small>
+  </div>
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

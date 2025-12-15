@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Contacto</title>
+    <link rel="stylesheet" href="contacto.css">
+
+
+
+<header class="navbar">
+  <div class="logo">DESIGN.COM</div>
+  <nav>
+    <ul class="nav-links">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="nosotros.html">Nosotros</a></li>
+      <li><a href="tienda.html">Tienda</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+      <li class="dropdown">
+        <a href="#">Más ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="noticias.html">Noticias</a></li>
+        </ul>
+      </li>
+    </ul>
+  </nav>
+</header>
+
+<body>
+
+ 
+
+    
+    <main class="container">
+
+        <div class="contenido">
+         
+            <section class="formulario">
+                <h1>Formulario de Contacto</h1>
+                <p>Formulario para consultas con nuestros agentes.</p>
+
+                <form id="contactForm">
+                    <label for="nombre">Nombre Completo:</label>
+                    <input type="text" id="nombre" name="nombre" required>
+
+                    <label for="email">Correo Electrónico:</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="archivo">Adjuntar documentos (opcional):</label>
+                    <input type="file" id="archivo" name="archivo">
+
+                    <label for="experiencia">Califica tu experiencia de navegación (1-5):</label>
+                    <input type="number" id="experiencia" name="experiencia" min="1" max="5" required>
+
+                    <label>
+                        <input type="checkbox" name="politica" required>
+                        Confirmo que he leído la política de privacidad.
+                    </label>
+
+                    <button type="submit" id="enviar">Enviar Mensaje</button>
+                </form>
+            </section>
+
+            
+            <section class="informacion">
+                <h2>Horarios de Atención</h2>
+                <table class="horarios">
+                    <tr>
+                        <th>Día</th>
+                        <th>Horario</th>
+                        <th>Estado</th>
+                    </tr>
+                    <tr>
+                        <td>Lunes - Viernes</td>
+                        <td>9:00 - 18:00</td>
+                        <td>Abierto</td>
+                    </tr>
+                    <tr>
+                        <td>Sábado</td>
+                        <td>9:00 - 13:00</td>
+                        <td>Medio día</td>
+                    </tr>
+                    <tr>
+                        <td>Domingo</td>
+                        <td>Cerrado</td>
+                        <td>Cerrado</td>
+                    </tr>
+                </table>
+
+                
+                <h2>Ubicación</h2>
+                <div id="mapa">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d353403.98493095086!2d-77.22373868558496!3d-11.863297853732437!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105c6e435a93c41%3A0xcdaaa71f277efd64!2sInstituto%20San%20Ignacio%20de%20Loyola%20(ISIL)!5e0!3m2!1ses-419!2spe!4v1765759912701!5m2!1ses-419!2spe" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    
+    <div id="modalExito" class="modal">
+        <div class="modal-content">
+            <h3>¡Éxito!</h3>
+            <p>Tu mensaje ha sido recibido. Te responderemos a la brevedad. (Esto es solo una simulación).</p>
+            <button onclick="cerrarModal()">Aceptar</button>
+        </div>
+    </div>
+
+    
+<footer class="footer py-4">
+  <div class="container text-center">
+    <p class="mb-1">Evaluación Integral ISIL © 2025-II</p>
+    <small>Curso de Diseño y Desarrollo Web</small>
+  </div>
+</footer>
+
+    
+    <script src="contacto.js"></script>
+</body>
+</html>
